@@ -1,0 +1,27 @@
+Id;Designator;Footprint;Quantity;Designation;Supplier and ref
+1;C1;C_Disc_D5.0mm_W2.5mm_P5.00mm;1;100nF;https://www.lcsc.com/product-detail/C2896070.html
+2;C2;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;1;10nF;https://www.lcsc.com/product-detail/C85973.html
+3;C3, C4;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;2;47pF;https://www.lcsc.com/product-detail/C1671.html
+4;C5, C7;C_0603_1608Metric_Pad1.08x0.95mm_HandSolder;2;100nF;https://www.lcsc.com/product-detail/C1591.html
+5;C6;CP_Elec_5x5.4;1;4.7uF;https://www.lcsc.com/product-detail/C51953425.html
+6;D1;LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder;1;RX (GREEN);https://www.lcsc.com/product-detail/C22371297.html
+7;D2;LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder;1;TX (ORANGE);https://www.lcsc.com/product-detail/C19273153.html
+8;FB1;R_0805_2012Metric_Pad1.20x1.40mm_HandSolder;1;600R 100MHz;https://www.lcsc.com/product-detail/C21519.html
+9;J1;PinSocket_2x11_P2.54mm_Vertical;1;Motherboard;https://www.lcsc.com/product-detail/C492428.html
+10;J2;IDC-Header_2x13_P2.54mm_Vertical;1;SD_Shield;https://www.lcsc.com/product-detail/C2894974.html
+11;J3;CUI_SDS-60J;1;DIN-6;https://www.digikey.fi/en/products/detail/same-sky-formerly-cui-devices/SDS-60J/97036?s=N4IgTCBcDaIMoBE4FoBsAGAUiAugXyA
+12;J4;PinSocket_1x01_P2.54mm_Vertical;1;Reset;https://www.lcsc.com/product-detail/C7501259.html
+13;J5;PinSocket_1x01_P2.54mm_Vertical;1;GND;https://www.lcsc.com/product-detail/C7501259.html
+14;J6;PinSocket_1x01_P2.54mm_Vertical;1;+5V;https://www.lcsc.com/product-detail/C7501259.html
+15;J7;USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal;1;USB_C_Receptacle_USB2.0;https://www.lcsc.com/product-detail/C3020560.html
+16;J8;PinHeader_2x03_P2.54mm_Vertical;1;USB_TTL;https://www.lcsc.com/product-detail/C42431837.html
+17;J9;PinHeader_1x03_P2.54mm_Horizontal;1;TTL_SERIAL;https://www.lcsc.com/product-detail/C2937625.html
+18;Q1;TO-92_Inline;1;PN2222A;Substitute: https://www.lcsc.com/product-detail/C896748.html
+19;R1, R2;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;5K1;https://www.lcsc.com/product-detail/C2907044.html
+20;R3, R4;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;27R;https://www.lcsc.com/product-detail/C137753.html
+21;R5, R6;R_0603_1608Metric_Pad0.98x0.95mm_HandSolder;2;270R;https://www.lcsc.com/product-detail/C22966.html
+22;RN1;R_Array_SIP8;1;3K3;https://www.digikey.fi/en/products/detail/bourns-inc/4608X-102-332LF/1089135
+23;SW1;SW_DIP_SPSTx01_Slide_9.78x4.72mm_W7.62mm_P2.54mm;1;TTY_KBD;https://www.lcsc.com/product-detail/C54769772.html
+24;SW2;SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm;1;SD_IEC;https://www.lcsc.com/product-detail/C54769773.html
+25;U1;DIP-14_W7.62mm_LongPads;1;74LS06;https://www.lcsc.com/product-detail/C21803.html
+26;U2;SSOP-16_3.9x4.9mm_P0.635mm;1;FT230XS;https://www.lcsc.com/product-detail/C69082.html
