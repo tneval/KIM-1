@@ -1,0 +1,27 @@
+﻿Reference,Qty,Value,Footprint,Datasheet,LCSC Part,Stock,Extra,Notes
+C1,1,100nF,Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm,,,,,
+C2,1,10nF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,,C85973,20.0,15.0,
+"C3,C4",2,47pF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,,C1671,100.0,90.0,
+"C5,C7",2,100nF,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,,C314282,100.0,90.0,
+C6,1,4.7uF,Capacitor_SMD:CP_Elec_5x5.4,,C51953425,10.0,5.0,
+D1,1,RX (GREEN),LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,,C22371297,50.0,45.0,
+D2,1,TX (ORANGE),LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder,,C19273153,100.0,95.0,
+FB1,1,600R 100MHz,Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder,,C21519,10.0,5.0,
+J1,1,Motherboard,Connector_PinSocket_2.54mm:PinSocket_2x11_P2.54mm_Vertical,,C492428,5.0,0.0,Missing from ibom (kicad)
+J2,1,SD_Shield,Connector_IDC:IDC-Header_2x13_P2.54mm_Vertical,,C2894974,5.0,0.0,
+J3,1,DIN-6,DIN_Round:CUI_SDS-60J,http://www.mouser.com/ds/2/18/40_c091_abd_e-75918.pdf,,,,
+J4,1,Reset,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,,,,,Get from MOBO stock?
+J5,1,GND,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,,,,,Get from MOBO stock?
+J6,1,+5V,Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical,,,,,Get from MOBO stock?
+J7,1,USB_C_Receptacle_USB2.0,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,https://www.usb.org/sites/default/files/documents/usb_type-c.zip,C2988369,5.0,0.0,
+J8,1,USB_TTL,Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical,,C42431837,20.0,15.0,
+J9,1,TTL_SERIAL,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal,,C2937625,60.0,55.0,Needed in MOBO?
+Q1,1,PN2222A,Package_TO_SOT_THT:TO-92_Inline,https://www.onsemi.com/pub/Collateral/PN2222-D.PDF,C896748,5.0,0.0,
+"R1,R2",2,5K1,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,,C2907044,100.0,90.0,
+"R3,R4",2,27R,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,,C2076769,50.0,40.0,
+"R5,R6",2,270R,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,,C22966,100.0,90.0,
+RN1,1,3K3,Resistor_THT:R_Array_SIP8,http://www.vishay.com/docs/31509/csc.pdf,,,,
+SW1,1,TTY_KBD,Button_Switch_THT:SW_DIP_SPSTx01_Slide_9.78x4.72mm_W7.62mm_P2.54mm,,C54769772,5.0,0.0,
+SW2,1,SD_IEC,Button_Switch_THT:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,,,,,Get from MEM stock?
+U1,1,74LS06,Package_DIP:DIP-14_W7.62mm_LongPads,http://www.ti.com/lit/gpn/sn74LS06,C21803,5.0,0.0,
+U2,1,FT230XS,Package_SO:SSOP-16_3.9x4.9mm_P0.635mm,https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT230X.pdf,,,,
