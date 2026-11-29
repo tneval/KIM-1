@@ -25,4 +25,5 @@ SW1,1.0,TTY_KBD,Button_Switch_THT:SW_DIP_SPSTx01_Slide_9.78x4.72mm_W7.62mm_P2.54
 SW2,1.0,SD_IEC,Button_Switch_THT:SW_DIP_SPSTx02_Slide_9.78x7.26mm_W7.62mm_P2.54mm,,,,,,Get from MEM stock?
 U1,1.0,74LS06,Package_DIP:DIP-14_W7.62mm_LongPads,http://www.ti.com/lit/gpn/sn74LS06,C21803,5.0,0.0,3.54,
 U2,1.0,FT230XS,Package_SO:SSOP-16_3.9x4.9mm_P0.635mm,https://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT230X.pdf,,,,,
-,,,,,,750.0,635.0,14.57,
+PCB board,1.0,,,,,5.0,0.0,15.75,
+,,,,,,750.0,635.0,30.32,

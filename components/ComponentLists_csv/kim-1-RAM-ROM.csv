@@ -21,4 +21,5 @@ U7,1.0,74LS04,Package_DIP:DIP-14_W7.62mm_LongPads,http://www.ti.com/lit/gpn/sn74
 U8,1.0,74LS133,Package_DIP:DIP-16_W7.62mm_LongPads,http://www.ti.com/lit/gpn/sn74LS133,,,,,,
 "U10,U11",2.0,74HCT541,Package_DIP:DIP-20_W7.62mm_LongPads,http://www.ti.com/lit/gpn/sn74HCT541,,,,,,
 X1,1.0,EDGE_CONN,MTU:EDGE_CONN,,,,,,,
-,,,,,,250.0,95.0,27.249999999999996,,
+PCB board,1.0,,,,,5.0,0.0,33.0,,
+,,,,,,250.0,95.0,60.25,,

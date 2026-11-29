@@ -27,4 +27,5 @@ RN5,1.0,3K3,Resistor_THT:R_Array_SIP6,http://www.vishay.com/docs/31509/csc.pdf,,
 U4,1.0,74LS245,Package_DIP:DIP-20_W7.62mm_LongPads,http://www.ti.com/lit/gpn/sn74LS245,C352966,5.0,0.0,5.3
 U5,1.0,74LS07,Package_DIP:DIP-14_W7.62mm_LongPads,www.ti.com/lit/ds/symlink/sn74ls07.pdf,C5197,5.0,0.0,2.95
 U6,1.0,74LS00,Package_DIP:DIP-14_W7.62mm_LongPads,http://www.ti.com/lit/gpn/sn74ls00,C42395504,5.0,0.0,0.81
-,,,,,,550.0,170.0,38.59
+PCB board,1.0,,,,,5.0,0.0,31.95
+,,,,,,555.0,170.0,70.54
